@@ -41,13 +41,6 @@ public interface IVoucherOrderService extends IService<VoucherOrder> {
      */
     Result seckillVoucherByUser(Long voucherId);
 
-    /**
-     * 通过redis实现分布式锁解决库存超卖问题
-     *
-     * @param voucherId
-     * @return
-     */
-    Result seckillVoucherWithRedis(Long voucherId);
 
     /**
      * 创建优惠券秒杀订单 重新获取IVoucherOrderService代理对象使事务生效
